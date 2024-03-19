@@ -1,5 +1,6 @@
 <a href="https://www.youtube.com/redirect?q=https://tv.apple.com/"><img class="logo" src="images/appletvplus.png"></a>
 <a href="https://www.youtube.com/redirect?q=https://disneyplus.com/home"><img class="logo" src="images/disneyplus.png"></a>
+<a href="https://www.youtube.com/redirect?q=https://hbomax.com"><img class="logo" src="images/hbomax.png"></a>
 <a href="https://www.youtube.com/redirect?q=https://primevideo.com"><img class="logo" src="images/primevideo.png"></a>
 <a href="https://www.youtube.com/redirect?q=https://discoveryplus.com"><img class="logo" src="images/discoveryplus.png"></a>
 <a href="https://www.youtube.com/redirect?q=https://viaplay.com/"><img class="logo" src="images/viaplay.png"></a>

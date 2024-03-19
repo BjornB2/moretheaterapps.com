@@ -36,7 +36,7 @@
       margin: 200px;
     }
     .logo {
-      width:13%;
+      width:12%;
     }
   </style>
 </head>
