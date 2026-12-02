@@ -20,6 +20,7 @@ if OUTPUT.exists():
     shutil.rmtree(OUTPUT)
 OUTPUT.mkdir()
 shutil.copytree(SOURCE / "images", OUTPUT / "images")
+shutil.copytree(SOURCE / "assets", OUTPUT / "assets")
 for name in ("index", "url", "donate"):
     (OUTPUT / f"{name}.html").write_text(render(SOURCE / f"{name}.php"))
 shutil.copyfile(SOURCE / "404.html", OUTPUT / "404.html")

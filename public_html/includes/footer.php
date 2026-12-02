@@ -1,3 +1,4 @@
-<center>
-  <p class="footer">Website created by Bj&ouml;rn Heirman. Privacy: No cookies. Analytics via self-hosted Umami.</p>
-</center>
+<footer class="site-footer">
+  <span>Website created by Bj&ouml;rn Heirman.</span>
+  <span>Privacy: No cookies. Analytics via self-hosted Umami.</span>
+</footer>

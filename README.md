@@ -30,6 +30,7 @@ Open [localhost:8000](http://localhost:8000). Rebuild after changing source file
 | `public_html/donate.php` | Donation page |
 | `public_html/includes/` | Shared page sections and service links |
 | `public_html/images/` | Service logos and other images |
+| `public_html/assets/` | Shared styles, viewport-based grid and URL form behavior |
 | `public_html/404.html` | Missing-page fallback and legacy URL redirects |
 | `scripts/build.py` | Static HTML build using Python’s standard library |
 | `.github/workflows/pages.yml` | Build and deployment to GitHub Pages |
@@ -38,6 +39,29 @@ Open [localhost:8000](http://localhost:8000). Rebuild after changing source file
 The `.php` files are source templates. The build expands their shared includes into `index.html`, `url.html` and `donate.html`, copies images and creates `_site/`. Only this generated directory is deployed. GitHub Pages does not execute PHP.
 
 To add or edit a service, update the appropriate file in `public_html/includes/` and place its image in `public_html/images/`.
+
+## Layout and interaction
+
+The launcher fits its tiles into the actual browser viewport, reserving space
+for the header and footer. It picks the number of columns that gives the largest
+usable logo area and recalculates when the available space changes. No model or
+screen-resolution detection is used. Service names are accessible labels, not
+visible captions. The custom URL form lives on a separate page.
+
+Tiles give immediate press feedback without delaying navigation. Reduced-motion
+preferences disable the scaling animation. Inline SVG frames crop excess canvas
+space without changing the source logo files, and center the visible marks.
+Separate size profiles balance square icons and wide wordmarks. Existing
+black-backed logos blend into their tiles with CSS `mix-blend-mode: screen`.
+Transparent PNGs or SVGs are preferable for new logos. Preserve the mark's
+proportions and update its frame when replacing a file with different dimensions.
+
+Official logo download sources, retained assets and destination check results
+are recorded in [the service audit](docs/service-checks.json). These HTTP checks
+do not establish playback compatibility in the Tesla browser.
+
+The URL form accepts addresses with or without `https://`, trims surrounding
+whitespace and only opens HTTP/HTTPS destinations through YouTube.
 
 ## Deployment and custom domain
 

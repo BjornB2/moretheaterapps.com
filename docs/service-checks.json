@@ -1,0 +1,319 @@
+{
+  "checked_on": "2026-12-02",
+  "scope": "22 service logos and 23 external destinations including support; local changes only.",
+  "limitations": [
+    "HTTP success does not confirm login, subscription playback, DRM or Tesla compatibility.",
+    "HBO Max and discovery+ returned HTTP 403 to the automated check; their official URLs were retained.",
+    "Retained marks were checked as described; absence of a verified newer asset is not a guarantee of current global branding."
+  ],
+  "logos": [
+    {
+      "file": "public_html/images/apple-tv-current.png",
+      "asset_source": "https://www.apple.com/v/apple-tv/c/images/overview/apple_tv_app_icon__cbmuer0ldewi_large_2x.png",
+      "official_page": "https://www.apple.com/apple-tv/",
+      "sha256": "5821a9d59e8d7987a623e62d741118a4463442d610ad1736f00acc330dd8acc2",
+      "action": "downloaded",
+      "note": "Current Apple TV icon, without the former plus sign."
+    },
+    {
+      "file": "public_html/images/disneyplus-current.png",
+      "asset_source": "https://cnbl-cdn.bamgrid.com/assets/3e17693b8248ad37a66f8d92439647627185b4da03e64e88c0b6edc7fb67fb7f/original",
+      "official_page": "https://www.disneyplus.com/",
+      "sha256": "3e17693b8248ad37a66f8d92439647627185b4da03e64e88c0b6edc7fb67fb7f",
+      "action": "downloaded",
+      "note": "Current white logo from the website header."
+    },
+    {
+      "file": "public_html/images/hbomax-current.svg",
+      "asset_source": "https://cdn.prod.website-files.com/6911e6b4bcc8af690d496a26/6911e6b4bcc8af690d496df3_HBO_Max_Vert_W_RGB.svg",
+      "official_page": "https://brand.hbomax.com/logos",
+      "sha256": "43e47112cf335fb493ada54f697ad441f1e1bd6146c734ef49168226928dbb24",
+      "action": "downloaded",
+      "note": "Current white stacked wordmark."
+    },
+    {
+      "file": "public_html/images/discoveryplus-current.svg",
+      "asset_source": "https://static.cdn.turner.com/2023-11/Discovery-Plus_White-v22.svg",
+      "official_page": "https://press.wbd.com/us/brands/discovery",
+      "sha256": "1dbced1367d10d456c336b2ce3fa4af9c790d17948ab4ef42aa6ab15f2dba279",
+      "action": "downloaded",
+      "note": "White logo from the official pressroom."
+    },
+    {
+      "file": "public_html/images/viaplay-current.svg",
+      "asset_source": "https://viaplay.com/",
+      "official_page": "https://viaplay.com/",
+      "sha256": "15a0c0e00d8daca2fdcfc3ce0e5796fa2aa468f054c3e944cef88c8cb8c5eda5",
+      "action": "downloaded",
+      "note": "Official inline header SVG, with its paths and colors preserved."
+    },
+    {
+      "file": "public_html/images/vtmgo-current.svg",
+      "asset_source": "https://www.vtmgo.be/vtmgo/img/vtmgo/logo-large.svg",
+      "official_page": "https://www.vtmgo.be/vtmgo",
+      "sha256": "7229a842014af21a7ee1f54a5e66b2b8f0c0a880c1a55a06d28a9b02797f9c90",
+      "action": "downloaded",
+      "note": "Current magenta wordmark."
+    },
+    {
+      "file": "public_html/images/nlziet-current.svg",
+      "asset_source": "https://www.nlziet.nl/nl/wp-content/themes/stuurlui/assets/img/logo.svg",
+      "official_page": "https://www.nlziet.nl/",
+      "sha256": "47816b08f14bac2c7e2e07be2b635ba17d21321d1724a584fb0bc4dd4d4e9b39",
+      "action": "downloaded",
+      "note": "Official scalable wordmark, retaining the current visual identity."
+    },
+    {
+      "file": "public_html/images/pathe-thuis-current.svg",
+      "asset_source": "https://www.pathe-thuis.nl/_nuxt/6479172594d8b17b7f5fc7ae172210d2.svg",
+      "official_page": "https://www.pathe-thuis.nl/",
+      "sha256": "7ac427287198d76d428fa0cca33d3d7c527772362e427dd4a4f122a0dbef2ebf",
+      "action": "downloaded",
+      "note": "Extracted the official logo symbol and viewBox from the site sprite; yellow and white variant."
+    },
+    {
+      "file": "public_html/images/videoland-current.svg",
+      "asset_source": "https://www.videoland.com/nl/",
+      "official_page": "https://www.videoland.com/nl/",
+      "sha256": "1907b44ee81d0796552cc9f2507ec80d240e32ea95e4a99123eafeb2b5a7570e",
+      "action": "downloaded",
+      "note": "Official inline wordmark; removed website-only sizing classes and set its inherited color to white."
+    },
+    {
+      "file": "public_html/images/zappelin-current.png",
+      "asset_source": "https://static.zappelin.nl/assets/Logo-NPO-Zappelin@2x-79cda2b3729896fa9587155bddb2c51beb21934ca888fb6a7c8d233ee95cefbe.png",
+      "official_page": "https://www.zappelin.nl/",
+      "sha256": "79cda2b3729896fa9587155bddb2c51beb21934ca888fb6a7c8d233ee95cefbe",
+      "action": "downloaded",
+      "note": "Official high-density site logo."
+    },
+    {
+      "file": "public_html/images/kpn-tv-current.svg",
+      "asset_source": "https://tv.kpn.com/assets/logo_kpn-CFJMAPO7.svg",
+      "official_page": "https://tv.kpn.com/",
+      "sha256": "e3f804809a8aedf1e4f930610d9e2df6abfc96df958d285624be3836b7d42d03",
+      "action": "downloaded",
+      "note": "Current wordmark from the KPN television webapp; the webapp uses the KPN wordmark rather than a TV+ lockup."
+    },
+    {
+      "file": "public_html/images/plex-current.svg",
+      "asset_source": "https://www.plex.tv/wp-content/uploads/2026/11/plex-logo-dark-background.svg",
+      "official_page": "https://www.plex.tv/nl/press/brand/",
+      "sha256": "8f95043aa084fbb5ead5a7718db245f4fa6c3666a797573278c663af1528fe91",
+      "action": "downloaded",
+      "note": "Current logo for dark backgrounds from the official brand kit."
+    },
+    {
+      "file": "public_html/images/instagram-current.webp",
+      "asset_source": "https://static.cdninstagram.com/rsrc.php/yw/r/icwX0xAk0pz.webp",
+      "official_page": "https://www.instagram.com/",
+      "sha256": "96ead83ee7245a854bd57393f1bc410712799bd7da3420d5b465d7b3e80d89f6",
+      "action": "downloaded",
+      "note": "Current 180px touch icon linked by Instagram itself."
+    },
+    {
+      "file": "public_html/images/retrogames-current.png",
+      "asset_source": "https://www.retrogames.cc/images/logo.png?v=20180731",
+      "official_page": "https://www.retrogames.cc/",
+      "sha256": "d0a336e7b4c63eda22e579435ebf1b6bc4a4924342ec737ba90c8a2f549ae9ec",
+      "action": "downloaded",
+      "note": "Original current site wordmark, without the padded 500px canvas in the previous local asset."
+    },
+    {
+      "name": "Prime Video",
+      "file": "public_html/images/primevideo.png",
+      "official_page": "https://www.primevideo.com/",
+      "action": "retained",
+      "note": "No replacement selected; existing blue wordmark retained. Automated homepage content is limited."
+    },
+    {
+      "name": "F1 TV",
+      "file": "public_html/images/f1tv.png",
+      "official_page": "https://www.formula1.com/en-us/subscribe-to-f1-tv",
+      "action": "retained",
+      "note": "Current F1 identity; kept the existing mark instead of replacing it with a lower-resolution favicon."
+    },
+    {
+      "name": "Pickx",
+      "file": "public_html/images/pickx.png",
+      "official_page": "https://tv.pickx.be/nl",
+      "action": "retained",
+      "note": "Existing Pickx identity retained; destination updated."
+    },
+    {
+      "name": "Telenet TV",
+      "file": "public_html/images/telenet.png",
+      "official_page": "https://www.telenet.tv/",
+      "action": "retained",
+      "note": "Existing smile/wordmark retained; checked official app icon."
+    },
+    {
+      "name": "Ziggo GO",
+      "file": "public_html/images/ziggogo.png",
+      "official_page": "https://www.ziggogo.tv/",
+      "action": "retained",
+      "note": "Existing orange Z app mark retained; checked official app icon."
+    },
+    {
+      "name": "NPO Start",
+      "file": "public_html/images/npostart.png",
+      "official_page": "https://npo.nl/start",
+      "action": "retained",
+      "note": "Existing Start lockup retained. Current site favicon confirms the orange NPO identity, but no newer complete Start lockup was verified."
+    },
+    {
+      "name": "VRT MAX",
+      "file": "public_html/images/vrtmax.png",
+      "official_page": "https://www.vrt.be/vrtmax/",
+      "action": "retained",
+      "note": "Existing VRT MAX identity retained; destination updated."
+    },
+    {
+      "name": "X",
+      "file": "public_html/images/x.png",
+      "official_page": "https://about.x.com/content/dam/about-twitter/x/brand-toolkit/x-brand-guidelines.pdf",
+      "action": "retained",
+      "note": "Existing X mark retained. The current brand landing page blocks automated access, so no newer mark was verified."
+    }
+  ],
+  "links": [
+    {
+      "name": "Ziggo GO",
+      "url": "https://www.ziggogo.tv/",
+      "result": "200 https://www.ziggogo.tv/",
+      "error": ""
+    },
+    {
+      "name": "NLZIET",
+      "url": "https://www.nlziet.nl/",
+      "result": "200 https://www.nlziet.nl/nl/",
+      "error": ""
+    },
+    {
+      "name": "Pathé Thuis",
+      "url": "https://www.pathe-thuis.nl/",
+      "result": "200 https://www.pathe-thuis.nl/over-pathe-thuis",
+      "error": ""
+    },
+    {
+      "name": "Videoland",
+      "url": "https://www.videoland.com/",
+      "result": "200 https://www.videoland.com/nl/",
+      "error": ""
+    },
+    {
+      "name": "NPO Start",
+      "url": "https://npo.nl/start",
+      "result": "200 https://npo.nl/start",
+      "error": ""
+    },
+    {
+      "name": "Zappelin",
+      "url": "https://www.zappelin.nl",
+      "result": "200 https://www.zappelin.nl/",
+      "error": ""
+    },
+    {
+      "name": "KPN TV+",
+      "url": "https://tv.kpn.com",
+      "result": "200 https://tv.kpn.com/",
+      "error": ""
+    },
+    {
+      "name": "VRT MAX",
+      "url": "https://www.vrt.be/vrtmax/",
+      "result": "200 https://www.vrt.be/vrtmax/",
+      "error": ""
+    },
+    {
+      "name": "RetroGames",
+      "url": "https://www.retrogames.cc/",
+      "result": "200 https://www.retrogames.cc/",
+      "error": ""
+    },
+    {
+      "name": "Plex",
+      "url": "https://app.plex.tv/desktop/#!/",
+      "result": "200 https://app.plex.tv/desktop/#!/",
+      "error": ""
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/",
+      "result": "200 https://www.instagram.com/",
+      "error": ""
+    },
+    {
+      "name": "X",
+      "url": "https://x.com/",
+      "result": "200 https://x.com/",
+      "error": ""
+    },
+    {
+      "name": "Keep it free. Buy me a coffee",
+      "url": "https://buymeacoffee.com/bjrno",
+      "result": "200 https://buymeacoffee.com/bjrno",
+      "error": ""
+    },
+    {
+      "name": "Apple TV",
+      "url": "https://tv.apple.com/",
+      "result": "200 https://tv.apple.com/",
+      "error": ""
+    },
+    {
+      "name": "Disney+",
+      "url": "https://www.disneyplus.com/home",
+      "result": "200 https://www.disneyplus.com/home",
+      "error": ""
+    },
+    {
+      "name": "HBO Max",
+      "url": "https://www.hbomax.com/",
+      "result": "403 https://www.hbomax.com/",
+      "error": ""
+    },
+    {
+      "name": "Prime Video",
+      "url": "https://www.primevideo.com/",
+      "result": "200 https://www.primevideo.com/",
+      "error": ""
+    },
+    {
+      "name": "discovery+",
+      "url": "https://www.discoveryplus.com/",
+      "result": "403 https://www.discoveryplus.com/",
+      "error": ""
+    },
+    {
+      "name": "Viaplay",
+      "url": "https://viaplay.com/",
+      "result": "200 https://viaplay.com/nl-nl/",
+      "error": ""
+    },
+    {
+      "name": "F1 TV",
+      "url": "https://f1tv.formula1.com/",
+      "result": "200 https://f1tv.formula1.com/",
+      "error": ""
+    },
+    {
+      "name": "Pickx",
+      "url": "https://tv.pickx.be/nl",
+      "result": "200 https://tv.pickx.be/nl",
+      "error": ""
+    },
+    {
+      "name": "Telenet TV",
+      "url": "https://www.telenet.tv/nl/home",
+      "result": "200 https://www.telenet.tv/nl/home",
+      "error": ""
+    },
+    {
+      "name": "VTM GO",
+      "url": "https://www.vtmgo.be/vtmgo",
+      "result": "200 https://www.vtmgo.be/vtmgo",
+      "error": ""
+    }
+  ]
+}

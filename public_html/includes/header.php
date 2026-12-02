@@ -1,4 +1,4 @@
-<center>
-  <h1>Click app below to open fullscreen</h1>
-  <p>Click "go to site" on the youtube page that opens.</p>
-</center>
+<header class="site-header">
+  <h1>More Theater Apps</h1>
+  <p>Choose an app, then tap “Go to site” on YouTube.</p>
+</header>

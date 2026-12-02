@@ -1,0 +1,90 @@
+* { box-sizing: border-box; }
+:root {
+  color-scheme: dark;
+  font-family: Helvetica, Arial, sans-serif;
+  background: #080808;
+  color: #f3f3f3;
+  --space: clamp(6px, 1.4vmin, 18px);
+}
+body { margin: 0; }
+a { color: inherit; }
+button, input { font: inherit; }
+[hidden] { display: none !important; }
+.launcher {
+  height: 100vh;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space);
+  padding: var(--space);
+}
+.site-header { text-align: center; flex: 0 0 auto; }
+.site-header h1 { font-size: clamp(18px, 3.2vmin, 30px); line-height: 1.15; margin: 0; font-weight: 600; }
+.site-header p { color: #b7b7b7; font-size: clamp(12px, 1.9vmin, 18px); line-height: 1.3; margin: 6px 0 0; }
+.app-grid {
+  --columns: 6;
+  --rows: 4;
+  display: grid;
+  grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+  grid-template-rows: repeat(var(--rows), minmax(0, 1fr));
+  gap: var(--space);
+  flex: 1 1 0;
+  min-height: 0;
+  min-width: 0;
+}
+.app-tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  padding: clamp(6px, 1.8vmin, 24px);
+  border: 1px solid #303030;
+  border-radius: clamp(8px, 1.5vmin, 16px);
+  background: #1b1b1d;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  transition: transform 120ms ease-out, background-color 120ms ease-out, border-color 120ms ease-out;
+}
+.app-tile svg { width: 60%; height: 60%; max-width: 100px; max-height: 100px; pointer-events: none; }
+.app-tile .brand-art { display: block; max-width: none; max-height: none; pointer-events: none; }
+.app-tile .brand-symbol { width: 64%; height: 64%; }
+.app-tile .brand-medium { width: 82%; height: 64%; }
+.app-tile .brand-wide { width: 92%; height: 60%; }
+.app-tile .legacy-logo { mix-blend-mode: screen; }
+.support-tile { display: grid; grid-template-rows: minmax(0, 1fr) auto; justify-items: center; gap: 5px; padding: 8px; }
+.support-tile .qr-code { width: 100%; height: 100%; max-width: none; max-height: none; }
+.support-caption { display: flex; flex-direction: column; align-items: center; gap: 1px; font-size: clamp(9px, 1.5vmin, 13px); line-height: 1.15; white-space: nowrap; }
+.support-caption strong { font-weight: 600; }
+.support-caption > span { color: #b7b7b7; font-size: .9em; }
+.app-tile:active { transform: scale(.97); background: #333336; border-color: #909094; }
+:where(a, button, input):focus-visible { outline: 3px solid #f4f4f4; outline-offset: 3px; }
+@media (hover: hover) {
+  .app-tile:hover { background-color: #27272a; border-color: #555; }
+  .app-tile:active { background-color: #333336; border-color: #909094; }
+}
+.site-footer { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 6px; flex: 0 0 auto; text-align: center; color: #909094; font-size: clamp(10px, 1.5vmin, 14px); line-height: 1.3; }
+@media (max-height: 460px) {
+  .launcher { --space: 6px; }
+  .launcher .site-header { display: flex; justify-content: center; align-items: baseline; flex-wrap: wrap; gap: 3px 14px; }
+  .launcher .site-header h1 { font-size: 16px; }
+  .launcher .site-header p { margin: 0; font-size: 11px; }
+  .launcher .site-footer { font-size: 10px; }
+  .app-tile { padding: 6px; }
+}
+.secondary-page { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; padding: clamp(16px, 3vmin, 32px); gap: 20px; }
+.back-link { align-self: flex-start; text-decoration: none; color: #b7b7b7; padding: 10px 0; }
+.back-link:hover { color: #fff; }
+.url-panel { width: min(100%, 760px); margin: auto; padding: 16px 0; }
+.url-panel .site-header { text-align: left; margin-bottom: 28px; }
+.url-form label { display: block; font-size: 14px; color: #bbb; margin-bottom: 8px; }
+.url-fields { display: flex; gap: 10px; }
+.url-fields input { min-width: 0; flex: 1; background: #1b1b1d; border: 1px solid #505054; border-radius: 10px; color: #fff; padding: 16px; font-size: 20px; }
+.url-fields button { cursor: pointer; border: 1px solid #f3f3f3; background: #f3f3f3; color: #111; border-radius: 10px; padding: 16px 20px; font-size: 18px; font-weight: 600; transition: transform 120ms ease-out; }
+.url-fields button:active { transform: scale(.97); }
+.field-hint, .field-error { font-size: 14px; line-height: 1.4; margin: 10px 0 0; }
+.field-hint { color: #909094; }
+.field-error { color: #ffaba2; }
+@media (max-width: 520px) { .url-fields { flex-direction: column; } }
+@media (prefers-reduced-motion: reduce) { .app-tile, .url-fields button { transition: none; } .app-tile:active, .url-fields button:active { transform: none; } }
