@@ -1,6 +1,7 @@
 <html>
 	<head>
 		<title>More Theater Apps</title>
+		<script defer src="https://umami.bjrno.com/script.js" data-website-id="069fbb52-7182-4f62-9762-63b302befc0e"></script>
 		<style>
 			body {
 				font-family: Helvetica, Arial;

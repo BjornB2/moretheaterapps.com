@@ -1,11 +1,11 @@
-<?php
-$url = $_GET['url'];
-if ($url){
-header('Location: https://www.youtube.com/redirect?q='. $url);
-}
-?>
 <html>
 	<?php include('includes/head.php'); ?>
+	<script>
+		const url = new URLSearchParams(window.location.search).get('url');
+		if (url) {
+			window.location.replace('https://www.youtube.com/redirect?q=' + encodeURIComponent(url));
+		}
+	</script>
 	<body>
 		<?php include('includes/headerurl.php'); ?>
 			<center>

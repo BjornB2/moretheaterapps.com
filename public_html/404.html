@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>More Theater Apps</title>
+  <script>
+    const pages = { 'index.php': 'index.html', 'url.php': 'url.html', 'donate.php': 'donate.html' };
+    const path = window.location.pathname;
+    const target = pages[path.substring(path.lastIndexOf('/') + 1)];
+    if (target) {
+      window.location.replace(path.substring(0, path.lastIndexOf('/') + 1) + target + window.location.search + window.location.hash);
+    }
+  </script>
+</head>
+<body>
+  <p>Page not found. <a href="./">Go to More Theater Apps</a>.</p>
+</body>
+</html>
